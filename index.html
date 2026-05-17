@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eduvibe Resources & Solutions — AI & STEM School Programs</title>
+  <meta name="description" content="Eduvibe Resources & Solutions delivers certified AI and STEM training programs for schools. Engage your students with our Half Day School Program and live event concepts." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════ -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo" aria-label="Eduvibe Home">
+      <div class="nav-logo-badge">EV</div>
+      <div class="nav-logo-text">
+        Eduvibe
+        <span>Resources &amp; Solutions</span>
+      </div>
+    </a>
+
+    <!-- Mobile toggle -->
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+      <li><a href="program.html">Program Activity</a></li>
+      <li><a href="trainer.html">Trainer Profile</a></li>
+    </ul>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-content">
+      <div class="hero-tag">AI &amp; STEM Education</div>
+
+      <h1>
+        Bringing <span>Real AI Skills</span><br />
+        Into Your School
+      </h1>
+
+      <p class="hero-desc">
+        Eduvibe Resources &amp; Solutions partners with schools across Malaysia to deliver
+        hands-on AI and STEM training programs — built for today's educators and designed
+        to genuinely excite students.
+      </p>
+
+      <div class="hero-actions">
+        <a href="program.html" class="btn btn-primary" id="heroCtaBtn">View Our Programs</a>
+        <a href="trainer.html" class="btn btn-outline" id="heroTrainerBtn">Meet the Trainer</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>50+</strong>
+          <span>Schools Reached</span>
+        </div>
+        <div class="hero-stat">
+          <strong>3+</strong>
+          <span>Years Experience</span>
+        </div>
+        <div class="hero-stat">
+          <strong>HRDC</strong>
+          <span>Certified Trainer</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <img
+        src="assets/hero-image.jpg"
+        alt="Educator and students engaging with AI technology in a classroom"
+        onerror="this.parentElement.innerHTML='<div style=\'display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:12px;padding:32px;text-align:center;\'><svg width=\'64\' height=\'64\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'#00A3A6\' stroke-width=\'1.5\' stroke-linecap=\'round\' stroke-linejoin=\'round\'><rect x=\'2\' y=\'3\' width=\'20\' height=\'14\' rx=\'2\'/><path d=\'M8 21h8M12 17v4\'/></svg><p style=\'color:#64748b;font-size:.85rem;\'>AI-powered classroom learning</p></div>'"
+      />
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       VIDEO PROGRAM SECTION
+  ════════════════════════════════════════ -->
+  <section class="video-section" id="program-video" aria-labelledby="videoHeading">
+    <div class="section-header">
+      <div class="section-tag">Watch the Program</div>
+      <h2 class="section-title" id="videoHeading">See Our Program in Action</h2>
+      <p class="section-subtitle">
+        Get a clear picture of what a real Eduvibe school session looks like —
+        engaging activities, practical AI tools, and real student involvement.
+      </p>
+    </div>
+
+    <!-- Responsive Video Container -->
+    <!-- ✏️ REPLACE the src below with your actual YouTube embed URL -->
+    <!-- Example: src="https://www.youtube.com/embed/YOUR_VIDEO_ID" -->
+    <div class="video-wrapper" role="region" aria-label="Program video">
+      <div class="video-placeholder" id="videoPlaceholder" tabindex="0" role="button" aria-label="Play program video">
+        <div class="video-play-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </div>
+        <p>Program Video — Add your YouTube link here</p>
+      </div>
+
+      <!--
+        INSTRUCTIONS (delete this comment once you've added your video):
+        1. Go to your YouTube video
+        2. Click Share → Embed
+        3. Copy the iframe code
+        4. Delete the <div class="video-placeholder"> block above
+        5. Paste the iframe here (inside .video-wrapper)
+
+        It should look like this:
+        <iframe
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+          title="Eduvibe School Program"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      -->
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       WHY CHOOSE EDUVIBE (FEATURES)
+  ════════════════════════════════════════ -->
+  <section class="features-section section" aria-labelledby="featuresHeading">
+    <div class="section-tag">Why Schools Choose Us</div>
+    <h2 class="section-title" id="featuresHeading">Built Specifically for Schools</h2>
+    <p class="section-subtitle">
+      Every element of our program is designed around the realities of a Malaysian school environment —
+      practical, curriculum-aware, and easy to approve.
+    </p>
+
+    <div class="features-grid">
+
+      <!-- Card 1 -->
+      <article class="feature-card" id="featureCard1">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+        </div>
+        <h3>Curriculum-Aligned Content</h3>
+        <p>
+          Sessions are structured to complement existing STEM subjects, making it straightforward
+          for headteachers to approve and integrate.
+        </p>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="feature-card" id="featureCard2">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3>Half-Day Format</h3>
+        <p>
+          A focused, half-day program that fits neatly into a school day with no major
+          schedule disruption — maximum impact, minimum friction.
+        </p>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="feature-card" id="featureCard3">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <h3>HRDC Certified Trainer</h3>
+        <p>
+          Led by a certified trainer with verified qualifications, giving school administrators
+          full confidence in the professionalism of every session.
+        </p>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="feature-card" id="featureCard4">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+          </svg>
+        </div>
+        <h3>Student-First Approach</h3>
+        <p>
+          Interactive, activity-based sessions that keep students engaged throughout —
+          not lectures, but real hands-on AI and STEM experiences.
+        </p>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="feature-card" id="featureCard5">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3>Practical AI Tools</h3>
+        <p>
+          Students and educators work with real, accessible AI tools — not theory.
+          They leave with skills they can actually use.
+        </p>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="feature-card" id="featureCard6">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+            <polyline points="10 9 9 9 8 9"/>
+          </svg>
+        </div>
+        <h3>Simple Booking Process</h3>
+        <p>
+          One short enquiry form is all it takes to get started. We handle the rest —
+          scheduling, materials, and coordination.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       CTA BANNER
+  ════════════════════════════════════════ -->
+  <section class="cta-section" aria-labelledby="ctaHeading">
+    <div class="section-tag" style="background:rgba(0,163,166,0.2);border-color:rgba(0,163,166,0.5);">
+      Get Started Today
+    </div>
+    <h2 id="ctaHeading">Ready to Bring AI Learning to Your School?</h2>
+    <p>
+      Submit a quick Request for Interest and we'll get back to you within 2 working days
+      to discuss what works best for your school.
+    </p>
+    <a href="program.html#rfi-form" class="btn btn-primary" id="ctaMainBtn">
+      Submit a Program Enquiry
+    </a>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" aria-label="Eduvibe Home">
+          <div class="nav-logo-badge">EV</div>
+          <div class="nav-logo-text">
+            Eduvibe
+            <span>Resources &amp; Solutions</span>
+          </div>
+        </a>
+        <p>
+          Delivering practical AI and STEM education programs to Malaysian schools.
+          Certified, student-focused, and ready to deploy.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="program.html">Program Activity</a></li>
+          <li><a href="trainer.html">Trainer Profile</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="program.html#half-day">Half Day School Program</a></li>
+          <li><a href="program.html#event-concept">Event Concept</a></li>
+          <li><a href="program.html#rfi-form">Submit an Enquiry</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Eduvibe Resources &amp; Solutions. All rights reserved.</p>
+      <p>Built for schools, by a certified trainer.</p>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════
+       SCRIPTS
+  ════════════════════════════════════════ -->
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks  = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close nav when a link is clicked (mobile)
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
